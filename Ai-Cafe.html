@@ -1,0 +1,1722 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Café Website</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="Cafe.css" />
+  </head>
+
+  <body>
+    <a class="visually-hidden-focusable" href="#main-content">Skip to main content</a>
+
+    <!-- =========================
+         Navbar
+    ========================== -->
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top"
+        aria-label="Primary navigation"
+      >
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="#">Lost' Café </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="#home">Home</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#menu">Menu</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#offers">Special Offers</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#gallery">Gallery</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#reviews">Reviews</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#booking">Book a Table</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main content -->
+    <main id="main-content">
+      <!-- Home -->
+      <section id="home" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center g-5 py-5">
+              <!-- Left Content -->
+              <div class="col-lg-6">
+                <span
+                  class="badge bg-warning text-dark px-3 py-2 rounded-pill mb-3"
+                >
+                  Freshly Brewed Every Day
+                </span>
+
+                <h1 class="display-3 fw-bold mb-4">
+                  Experience the Perfect Cup of Coffee
+                </h1>
+
+                <h5 class="text-secondary mb-3">
+                  Where Every Sip Feels Like Home
+                </h5>
+
+                <p class="lead text-muted mb-4">
+                  Enjoy handcrafted coffee, freshly baked pastries, and a warm,
+                  relaxing atmosphere designed for conversations, work, and
+                  memorable moments with friends and family.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3">
+                  <a href="#menu" class="btn btn-dark btn-lg rounded-pill px-4">
+                    <i class="bi bi-cup-hot-fill me-2"></i>
+                    View Menu
+                  </a>
+
+                  <a
+                    href="#booking"
+                    class="btn btn-warning btn-lg rounded-pill px-4"
+                  >
+                    <i class="bi bi-calendar-check me-2"></i>
+                    Book a Table
+                  </a>
+                </div>
+              </div>
+
+              <!-- Right Image -->
+              <div class="col-lg-6 text-center">
+                <img
+                  src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+                  class="img-fluid rounded-4 shadow-lg"
+                  alt="Coffee Cup"
+                />
+              </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="row text-center g-4 pt-5">
+              <div class="col-6 col-md-3">
+                <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+                  <h2 class="fw-bold text-warning mb-2">15+</h2>
+
+                  <p class="mb-0 text-muted">Years Serving Coffee</p>
+                </div>
+              </div>
+
+              <div class="col-6 col-md-3">
+                <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+                  <h2 class="fw-bold text-warning mb-2">50+</h2>
+
+                  <p class="mb-0 text-muted">Menu Items</p>
+                </div>
+              </div>
+
+              <div class="col-6 col-md-3">
+                <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+                  <h2 class="fw-bold text-warning mb-2">10,000+</h2>
+
+                  <p class="mb-0 text-muted">Happy Customers</p>
+                </div>
+              </div>
+
+              <div class="col-6 col-md-3">
+                <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+                  <h2 class="fw-bold text-warning mb-2">7</h2>
+
+                  <p class="mb-0 text-muted">Open Days a Week</p>
+                </div>
+              </div>
+            </div>
+          </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="py-5">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <!-- Left Image -->
+            <div class="col-lg-6">
+              <img
+                src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
+                class="img-fluid rounded-4 shadow-lg w-100"
+                alt="Cafe Interior"
+              />
+            </div>
+
+            <!-- Right Content -->
+            <div class="col-lg-6">
+              <span
+                class="badge bg-warning text-dark px-3 py-2 rounded-pill mb-3"
+              >
+                About Our Café
+              </span>
+
+              <h2 class="display-5 fw-bold mb-4">
+                A Place Where Great Coffee Meets Great Company
+              </h2>
+
+              <div class="mb-4">
+                <h5 class="fw-bold mb-2">Our Story</h5>
+
+                <p class="text-muted mb-0">
+                  Established with a passion for exceptional coffee and warm
+                  hospitality, our café has become a favorite gathering place
+                  for families, friends, students, and professionals. Every cup
+                  is prepared with care to create memorable experiences.
+                </p>
+              </div>
+
+              <div class="mb-4">
+                <h5 class="fw-bold mb-2">Our Mission</h5>
+
+                <p class="text-muted mb-0">
+                  We aim to serve freshly brewed coffee, delicious food, and
+                  handcrafted beverages using carefully selected ingredients
+                  while providing a comfortable environment where everyone feels
+                  welcome.
+                </p>
+              </div>
+
+              <div>
+                <h5 class="fw-bold mb-2">Our Promise</h5>
+
+                <p class="text-muted mb-0">
+                  From premium coffee beans to friendly customer service, we are
+                  committed to maintaining quality, consistency, and a cozy
+                  atmosphere that keeps our guests coming back every day.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Features -->
+          <div class="row g-4 mt-5">
+            <div class="col-sm-6 col-lg-3">
+              <div class="card border-0 shadow-sm h-100 text-center rounded-4">
+                <div class="card-body p-4">
+                  <div class="display-6 text-warning mb-3">
+                    <i class="bi bi-basket2-fill"></i>
+                  </div>
+
+                  <h5 class="fw-bold">Fresh Ingredients</h5>
+
+                  <p class="text-muted mb-0">
+                    Carefully selected ingredients prepared fresh every day.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <div class="card border-0 shadow-sm h-100 text-center rounded-4">
+                <div class="card-body p-4">
+                  <div class="display-6 text-warning mb-3">
+                    <i class="bi bi-cup-hot-fill"></i>
+                  </div>
+
+                  <h5 class="fw-bold">Premium Coffee Beans</h5>
+
+                  <p class="text-muted mb-0">
+                    Expertly sourced beans for a rich and authentic flavor.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <div class="card border-0 shadow-sm h-100 text-center rounded-4">
+                <div class="card-body p-4">
+                  <div class="display-6 text-warning mb-3">
+                    <i class="bi bi-house-heart-fill"></i>
+                  </div>
+
+                  <h5 class="fw-bold">Cozy Ambience</h5>
+
+                  <p class="text-muted mb-0">
+                    A warm and inviting space to relax, work, or meet friends.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <div class="card border-0 shadow-sm h-100 text-center rounded-4">
+                <div class="card-body p-4">
+                  <div class="display-6 text-warning mb-3">
+                    <i class="bi bi-emoji-smile-fill"></i>
+                  </div>
+
+                  <h5 class="fw-bold">Friendly Service</h5>
+
+                  <p class="text-muted mb-0">
+                    Our dedicated team ensures every guest feels valued and
+                    welcome.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu -->
+      <section id="menu" class="py-5 bg-light">
+        <div class="container">
+          <!-- Section Heading -->
+          <div class="text-center mb-5">
+            <span
+              class="badge bg-warning text-dark px-3 py-2 rounded-pill mb-3"
+            >
+              Our Menu
+            </span>
+
+            <h2 class="display-5 fw-bold">
+              Freshly Prepared & Served with Love
+            </h2>
+
+            <p class="text-muted">
+              Explore our delicious selection of handcrafted coffee, tasty
+              meals, and irresistible desserts.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <!-- Coffee -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Coffee"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-cup-hot-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Coffee</h5>
+                  <p class="text-muted small">Freshly brewed classic coffee.</p>
+                  <h5 class="text-dark fw-bold">₹120</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espresso -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Espresso"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-cup-hot-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Espresso</h5>
+                  <p class="text-muted small">
+                    Rich and intense espresso shot.
+                  </p>
+                  <h5 class="fw-bold">₹140</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cappuccino -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Cappuccino"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-cup-hot-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Cappuccino</h5>
+                  <p class="text-muted small">
+                    Smooth coffee with creamy foam.
+                  </p>
+                  <h5 class="fw-bold">₹180</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Latte -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="images/lattee.jfif"
+                  class="card-img-top"
+                  alt="Latte"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-cup-hot-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Latte</h5>
+                  <p class="text-muted small">
+                    Creamy milk blended with espresso.
+                  </p>
+                  <h5 class="fw-bold">₹190</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mocha -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1579888944880-d98341245702?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Mocha"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-cup-hot-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Mocha</h5>
+                  <p class="text-muted small">
+                    Coffee blended with rich chocolate.
+                  </p>
+                  <h5 class="fw-bold">₹220</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cold Coffee -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Cold Coffee"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-cup-straw fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Cold Coffee</h5>
+                  <p class="text-muted small">
+                    Refreshing chilled coffee delight.
+                  </p>
+                  <h5 class="fw-bold">₹210</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pizza -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Pizza"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-pie-chart-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Pizza</h5>
+                  <p class="text-muted small">
+                    Loaded with cheese and toppings.
+                  </p>
+                  <h5 class="fw-bold">₹350</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Burger -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Burger"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-egg-fried fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Burger</h5>
+                  <p class="text-muted small">
+                    Juicy burger with fresh veggies.
+                  </p>
+                  <h5 class="fw-bold">₹240</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pasta -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Pasta"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-bowl-hot-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Pasta</h5>
+                  <p class="text-muted small">Creamy Italian-style pasta.</p>
+                  <h5 class="fw-bold">₹290</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sandwich -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Sandwich"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-basket-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Sandwich</h5>
+                  <p class="text-muted small">
+                    Grilled sandwich with fresh filling.
+                  </p>
+                  <h5 class="fw-bold">₹180</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- French Fries -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="French Fries"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-stars fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">French Fries</h5>
+                  <p class="text-muted small">Golden crispy potato fries.</p>
+                  <h5 class="fw-bold">₹150</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Garlic Bread -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Garlic Bread"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-basket2-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Garlic Bread</h5>
+                  <p class="text-muted small">
+                    Fresh baked garlic butter bread.
+                  </p>
+                  <h5 class="fw-bold">₹170</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Chocolate Cake -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Chocolate Cake"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-cake2-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Chocolate Cake</h5>
+                  <p class="text-muted small">Rich chocolate layered cake.</p>
+                  <h5 class="fw-bold">₹220</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cheesecake -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Cheesecake"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-cake2-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Cheesecake</h5>
+                  <p class="text-muted small">
+                    Creamy cheesecake with a crisp base.
+                  </p>
+                  <h5 class="fw-bold">₹240</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Brownie -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Brownie"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-cake2-fill fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Brownie</h5>
+                  <p class="text-muted small">
+                    Soft chocolate brownie delight.
+                  </p>
+                  <h5 class="fw-bold">₹180</h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ice Cream -->
+            <div class="col-sm-6 col-md-4 col-lg-3">
+              <div class="card h-100 border-0 shadow rounded-4 menu-card">
+                <img
+                  src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80"
+                  class="card-img-top"
+                  alt="Ice Cream"
+                />
+                <div class="card-body text-center">
+                  <i class="bi bi-snow2 fs-2 text-warning"></i>
+                  <h5 class="fw-bold mt-3">Ice Cream</h5>
+                  <p class="text-muted small">
+                    Creamy frozen dessert in various flavors.
+                  </p>
+                  <h5 class="fw-bold">₹160</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+             Special Offers
+        ========================== -->
+      <!-- =========================
+     Special Offers
+========================== -->
+      <section id="offers" class="py-5" aria-labelledby="offers-heading">
+        <div class="container">
+          <!-- Section Heading -->
+          <div class="text-center mb-5">
+            <span
+              class="badge bg-warning text-dark px-3 py-2 rounded-pill mb-3"
+            >
+              Limited Time Offers
+            </span>
+
+            <h2 id="offers-heading" class="display-5 fw-bold">Delicious Deals You Can't Miss</h2>
+
+            <p class="text-muted">
+              Enjoy exclusive café offers crafted to make every visit even more
+              rewarding.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <!-- Offer 1 -->
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="card border-0 shadow rounded-4 overflow-hidden offer-card h-100"
+              >
+                <div class="position-relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80"
+                    class="card-img-top"
+                    alt="Buy One Get One Coffee"
+                  />
+
+                  <span
+                    class="badge bg-danger position-absolute top-0 end-0 m-3 px-3 py-2"
+                  >
+                    50% OFF
+                  </span>
+                </div>
+
+                <div class="card-body d-flex flex-column">
+                  <h5 class="fw-bold">Buy One Get One Coffee</h5>
+
+                  <p class="text-muted flex-grow-1">
+                    Purchase any hot coffee and receive another one absolutely
+                    free. Perfect for sharing with a friend.
+                  </p>
+
+                  <a href="#booking" class="btn btn-warning rounded-pill">
+                    <i class="bi bi-cart-check me-2"></i>
+                    Order Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Offer 2 -->
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="card border-0 shadow rounded-4 overflow-hidden offer-card h-100"
+              >
+                <div class="position-relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=700&q=80"
+                    class="card-img-top"
+                    alt="Weekend Family Combo"
+                  />
+
+                  <span
+                    class="badge bg-success position-absolute top-0 end-0 m-3 px-3 py-2"
+                  >
+                    30% OFF
+                  </span>
+                </div>
+
+                <div class="card-body d-flex flex-column">
+                  <h5 class="fw-bold">Weekend Family Combo</h5>
+
+                  <p class="text-muted flex-grow-1">
+                    Treat your family to pizzas, burgers, fries, and refreshing
+                    beverages at an amazing weekend price.
+                  </p>
+
+                  <a href="#booking" class="btn btn-warning rounded-pill">
+                    <i class="bi bi-cart-check me-2"></i>
+                    Order Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Offer 3 -->
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="card border-0 shadow rounded-4 overflow-hidden offer-card h-100"
+              >
+                <div class="position-relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=700&q=80"
+                    class="card-img-top"
+                    alt="Student Discount"
+                  />
+
+                  <span
+                    class="badge bg-primary position-absolute top-0 end-0 m-3 px-3 py-2"
+                  >
+                    20% OFF
+                  </span>
+                </div>
+
+                <div class="card-body d-flex flex-column">
+                  <h5 class="fw-bold">Student Discount</h5>
+
+                  <p class="text-muted flex-grow-1">
+                    Students enjoy special savings on coffee, sandwiches, and
+                    desserts by showing a valid student ID.
+                  </p>
+
+                  <a href="#booking" class="btn btn-warning rounded-pill">
+                    <i class="bi bi-cart-check me-2"></i>
+                    Order Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Offer 4 -->
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="card border-0 shadow rounded-4 overflow-hidden offer-card h-100"
+              >
+                <div class="position-relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80"
+                    class="card-img-top"
+                    alt="Breakfast Combo"
+                  />
+
+                  <span
+                    class="badge bg-warning text-dark position-absolute top-0 end-0 m-3 px-3 py-2"
+                  >
+                    SAVE ₹150
+                  </span>
+                </div>
+
+                <div class="card-body d-flex flex-column">
+                  <h5 class="fw-bold">Breakfast Combo</h5>
+
+                  <p class="text-muted flex-grow-1">
+                    Start your morning with coffee, garlic bread, and a freshly
+                    baked pastry at a special combo price.
+                  </p>
+
+                  <a href="#booking" class="btn btn-warning rounded-pill">
+                    <i class="bi bi-cart-check me-2"></i>
+                    Order Now
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+     Why Choose Us
+========================== -->
+      <section id="why-choose-us" class="py-5 bg-light" aria-labelledby="why-choose-heading">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <!-- Left Image -->
+            <div class="col-lg-6">
+              <img
+                src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=900&q=80"
+                class="img-fluid rounded-4 shadow-lg w-100"
+                alt="Modern Café"
+              />
+            </div>
+
+            <!-- Right Content -->
+            <div class="col-lg-6">
+              <span
+                class="badge bg-warning text-dark px-3 py-2 rounded-pill mb-3"
+              >
+                Why Choose Us
+              </span>
+
+              <h2 class="display-5 fw-bold mb-4">
+                More Than Coffee, It's an Experience
+              </h2>
+
+              <p class="text-muted mb-4">
+                We combine premium ingredients, skilled baristas, exceptional
+                service, and a welcoming atmosphere to create memorable moments
+                for every guest who walks through our doors.
+              </p>
+
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="d-flex align-items-start">
+                    <i class="bi bi-cup-hot-fill text-warning fs-3 me-3"></i>
+                    <div>
+                      <h6 class="fw-bold mb-1">Freshly Brewed Coffee</h6>
+                      <p class="text-muted small mb-0">
+                        Crafted fresh throughout the day.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6">
+                  <div class="d-flex align-items-start">
+                    <i class="bi bi-award-fill text-warning fs-3 me-3"></i>
+                    <div>
+                      <h6 class="fw-bold mb-1">Experienced Chefs</h6>
+                      <p class="text-muted small mb-0">
+                        Delicious meals prepared with care.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6">
+                  <div class="d-flex align-items-start">
+                    <i
+                      class="bi bi-lightning-charge-fill text-warning fs-3 me-3"
+                    ></i>
+                    <div>
+                      <h6 class="fw-bold mb-1">Fast Service</h6>
+                      <p class="text-muted small mb-0">
+                        Fresh orders served quickly.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6">
+                  <div class="d-flex align-items-start">
+                    <i
+                      class="bi bi-house-heart-fill text-warning fs-3 me-3"
+                    ></i>
+                    <div>
+                      <h6 class="fw-bold mb-1">Comfortable Seating</h6>
+                      <p class="text-muted small mb-0">
+                        Relax in a warm and cozy setting.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6">
+                  <div class="d-flex align-items-start">
+                    <i class="bi bi-wifi text-warning fs-3 me-3"></i>
+                    <div>
+                      <h6 class="fw-bold mb-1">Free Wi-Fi</h6>
+                      <p class="text-muted small mb-0">
+                        Stay connected while you unwind.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6">
+                  <div class="d-flex align-items-start">
+                    <i class="bi bi-cash-coin text-warning fs-3 me-3"></i>
+                    <div>
+                      <h6 class="fw-bold mb-1">Affordable Prices</h6>
+                      <p class="text-muted small mb-0">
+                        Great taste at great value.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-5">
+                <a
+                  href="#menu"
+                  class="btn btn-warning btn-lg rounded-pill px-4"
+                >
+                  <i class="bi bi-book-half me-2"></i>
+                  Explore Menu
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+             Gallery
+        ========================== -->
+      <!-- =========================
+     Gallery
+========================== -->
+      <section id="gallery" class="py-5 bg-light" aria-labelledby="gallery-heading">
+        <div class="container">
+          <!-- Section Heading -->
+          <div class="text-center mb-5">
+            <span
+              class="badge bg-warning text-dark px-3 py-2 rounded-pill mb-3"
+            >
+              Our Gallery
+            </span>
+
+            <h2 id="gallery-heading" class="display-5 fw-bold">A Glimpse Into Our Café</h2>
+
+            <p class="text-muted">
+              Take a look at our delicious food, handcrafted coffee, desserts,
+              and the cozy atmosphere that makes every visit memorable.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Coffee"
+                />
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Cafe Interior"
+                />
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Pizza"
+                />
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Burger"
+                />
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Cappuccino"
+                />
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Pasta"
+                />
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Chocolate Cake"
+                />
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Ice Cream"
+                />
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Breakfast"
+                />
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Sandwich"
+                />
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Cafe Seating"
+                />
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="gallery-item rounded-4 shadow overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80"
+                  class="img-fluid w-100"
+                  alt="Espresso"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-5">
+            <a href="#" class="btn btn-warning btn-lg rounded-pill px-5">
+              <i class="bi bi-images me-2"></i>
+              View More
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section id="reviews" class="py-5" aria-labelledby="reviews-heading">
+        <div class="container">
+          <!-- Section Heading -->
+          <div class="text-center mb-5">
+            <span
+              class="badge bg-warning text-dark px-3 py-2 rounded-pill mb-3"
+            >
+              Customer Reviews
+            </span>
+
+            <h2 id="reviews-heading" class="display-5 fw-bold">What Our Customers Say</h2>
+
+            <p class="text-muted">
+              We take pride in serving delicious food, premium coffee, and
+              creating memorable experiences for every guest.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <!-- Review 1 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 shadow-sm rounded-4 h-100 review-card">
+                <div class="card-body text-center p-4">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/44.jpg"
+                    class="rounded-circle shadow mb-3"
+                    width="90"
+                    height="90"
+                    alt="Customer"
+                  />
+
+                  <h5 class="fw-bold mb-2">Emily Johnson</h5>
+
+                  <div class="text-warning mb-3">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+
+                  <p class="text-muted mb-0">
+                    The coffee is rich, the desserts are amazing, and the
+                    atmosphere is perfect for relaxing after work.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 shadow-sm rounded-4 h-100 review-card">
+                <div class="card-body text-center p-4">
+                  <img
+                    src="https://randomuser.me/api/portraits/men/32.jpg"
+                    class="rounded-circle shadow mb-3"
+                    width="90"
+                    height="90"
+                    alt="Customer"
+                  />
+
+                  <h5 class="fw-bold mb-2">Daniel Smith</h5>
+
+                  <div class="text-warning mb-3">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+
+                  <p class="text-muted mb-0">
+                    Friendly staff, quick service, and one of the best
+                    cappuccinos I've ever had.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 shadow-sm rounded-4 h-100 review-card">
+                <div class="card-body text-center p-4">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/68.jpg"
+                    class="rounded-circle shadow mb-3"
+                    width="90"
+                    height="90"
+                    alt="Customer"
+                  />
+
+                  <h5 class="fw-bold mb-2">Sophia Brown</h5>
+
+                  <div class="text-warning mb-3">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+
+                  <p class="text-muted mb-0">
+                    I absolutely loved the breakfast combo and cozy ambience.
+                    Highly recommended.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 shadow-sm rounded-4 h-100 review-card">
+                <div class="card-body text-center p-4">
+                  <img
+                    src="https://randomuser.me/api/portraits/men/75.jpg"
+                    class="rounded-circle shadow mb-3"
+                    width="90"
+                    height="90"
+                    alt="Customer"
+                  />
+
+                  <h5 class="fw-bold mb-2">Michael Davis</h5>
+
+                  <div class="text-warning mb-3">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+
+                  <p class="text-muted mb-0">
+                    Excellent food quality, comfortable seating, and very
+                    affordable prices.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 5 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 shadow-sm rounded-4 h-100 review-card">
+                <div class="card-body text-center p-4">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/12.jpg"
+                    class="rounded-circle shadow mb-3"
+                    width="90"
+                    height="90"
+                    alt="Customer"
+                  />
+
+                  <h5 class="fw-bold mb-2">Olivia Wilson</h5>
+
+                  <div class="text-warning mb-3">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+
+                  <p class="text-muted mb-0">
+                    A wonderful place to enjoy coffee while working. Free Wi-Fi
+                    and excellent service make it even better.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 6 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card border-0 shadow-sm rounded-4 h-100 review-card">
+                <div class="card-body text-center p-4">
+                  <img
+                    src="https://randomuser.me/api/portraits/men/18.jpg"
+                    class="rounded-circle shadow mb-3"
+                    width="90"
+                    height="90"
+                    alt="Customer"
+                  />
+
+                  <h5 class="fw-bold mb-2">James Anderson</h5>
+
+                  <div class="text-warning mb-3">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+
+                  <p class="text-muted mb-0">
+                    Fresh coffee, delicious cakes, and outstanding hospitality.
+                    I'll definitely be coming back again.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+             Book a Table
+        ========================== -->
+      <!-- =========================
+     Book a Table
+========================== -->
+      <section id="booking" class="py-5 bg-light" aria-labelledby="booking-heading">
+        <div class="container">
+          <div class="text-center mb-5">
+            <span
+              class="badge bg-warning text-dark px-3 py-2 rounded-pill mb-3"
+            >
+              Reserve Your Table
+            </span>
+
+            <h2 id="booking-heading" class="display-5 fw-bold">
+              Book a Memorable Dining Experience
+            </h2>
+
+            <p class="text-muted">
+              Reserve your favorite table in advance and let us make your visit
+              comfortable, relaxing, and unforgettable.
+            </p>
+          </div>
+
+          <div class="row g-5 align-items-center">
+            <!-- Left Side -->
+            <div class="col-lg-5">
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+                class="img-fluid rounded-4 shadow-lg mb-4"
+                alt="Restaurant Reservation"
+              />
+
+              <h3 class="fw-bold mb-3">Reserve Your Perfect Table Today</h3>
+
+              <p class="text-muted mb-3">
+                Whether you're planning a romantic dinner, celebrating a special
+                occasion, or meeting friends and family, we'll make sure your
+                table is ready when you arrive.
+              </p>
+
+              <p class="text-muted">
+                Enjoy premium coffee, delicious food, warm hospitality, and a
+                relaxing atmosphere while we take care of the rest.
+              </p>
+            </div>
+
+            <!-- Right Side -->
+            <div class="col-lg-7">
+              <div class="card border-0 shadow rounded-4">
+                <div class="card-body p-4 p-lg-5">
+                  <form>
+                    <div class="row g-3">
+                      <div class="col-md-6">
+                        <label for="reservationName" class="form-label">Full Name</label>
+                        <input
+                          id="reservationName"
+                          name="reservationName"
+                          type="text"
+                          class="form-control"
+                          placeholder="Enter your full name"
+                          required
+                        />
+                      </div>
+
+                      <div class="col-md-6">
+                        <label for="reservationEmail" class="form-label">Email Address</label>
+                        <input
+                          id="reservationEmail"
+                          name="reservationEmail"
+                          type="email"
+                          class="form-control"
+                          placeholder="Enter your email"
+                          required
+                        />
+                      </div>
+
+                      <div class="col-md-6">
+                        <label for="reservationPhone" class="form-label">Mobile Number</label>
+                        <input
+                          id="reservationPhone"
+                          name="reservationPhone"
+                          type="tel"
+                          class="form-control"
+                          placeholder="Enter mobile number"
+                          required
+                        />
+                      </div>
+
+                      <div class="col-md-6">
+                        <label for="guestCount" class="form-label">Number of Guests</label>
+                        <select id="guestCount" name="guestCount" class="form-select" required>
+                          <option value="" selected>Select Guests</option>
+                          <option value="1">1 Person</option>
+                          <option value="2">2 People</option>
+                          <option value="3">3 People</option>
+                          <option value="4">4 People</option>
+                          <option value="5">5+</option>
+                        </select>
+                      </div>
+
+                      <div class="col-md-6">
+                        <label for="reservationDate" class="form-label">Reservation Date</label>
+                        <input id="reservationDate" name="reservationDate" type="date" class="form-control" required />
+                      </div>
+
+                      <div class="col-md-6">
+                        <label for="reservationTime" class="form-label">Reservation Time</label>
+                        <input id="reservationTime" name="reservationTime" type="time" class="form-control" required />
+                      </div>
+
+                      <div class="col-md-6">
+                        <label for="seatingPreference" class="form-label">Seating Preference</label>
+                        <select id="seatingPreference" name="seatingPreference" class="form-select" required>
+                          <option value="" selected>Select Seating</option>
+                          <option value="indoor">Indoor</option>
+                          <option value="outdoor">Outdoor</option>
+                          <option value="window">Window Seat</option>
+                        </select>
+                      </div>
+
+                      <div class="col-md-6">
+                        <label for="specialOccasion" class="form-label">Special Occasion</label>
+                        <select id="specialOccasion" name="specialOccasion" class="form-select">
+                          <option value="" selected>Select Occasion</option>
+                          <option value="birthday">Birthday</option>
+                          <option value="anniversary">Anniversary</option>
+                          <option value="business">Business Meeting</option>
+                          <option value="other">Other</option>
+                        </select>
+                      </div>
+
+                      <div class="col-12">
+                        <label for="specialRequests" class="form-label">Special Requests</label>
+                        <textarea
+                          id="specialRequests"
+                          name="specialRequests"
+                          class="form-control"
+                          rows="4"
+                          placeholder="Let us know if you have any special requests..."
+                        ></textarea>
+                      </div>
+
+                      <div class="col-12">
+                        <div class="form-check">
+                          <input
+                            class="form-check-input"
+                            type="checkbox"
+                            id="reservationPolicy"
+                            required
+                          />
+
+                          <label
+                            class="form-check-label"
+                            for="reservationPolicy"
+                          >
+                            I agree to the reservation policy and understand
+                            that reservation timing may vary during peak hours.
+                          </label>
+                        </div>
+                      </div>
+
+                      <div class="col-12">
+                        <button
+                          type="submit"
+                          class="btn btn-warning btn-lg rounded-pill px-5"
+                        >
+                          <i class="bi bi-calendar-check-fill me-2" aria-hidden="true"></i>
+                          Reserve Table
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+             Contact
+        ========================== -->
+      <!-- =========================
+     Contact
+========================== -->
+      <section id="contact" class="py-5" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="text-center mb-5">
+            <span
+              class="badge bg-warning text-dark rounded-pill px-3 py-2 mb-3"
+            >
+              Contact Us
+            </span>
+
+            <h2 id="contact-heading" class="display-5 fw-bold">Get Connected to us for Furthure</h2>
+
+            <p class="text-muted">
+              Have questions or want to reserve a table? Send us a message or
+              visit our café.
+            </p>
+          </div>
+
+          <div class="row g-5">
+            <!-- Contact Form -->
+            <div class="col-lg-6">
+              <div class="card border-0 shadow rounded-4">
+                <div class="card-body p-4 p-lg-5">
+                  <form>
+                    <div class="mb-3">
+                      <label for="contactName" class="form-label">Name</label>
+                      <input id="contactName" name="contactName" type="text" class="form-control" required />
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="contactEmail" class="form-label">Email</label>
+                      <input id="contactEmail" name="contactEmail" type="email" class="form-control" required />
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="contactPhone" class="form-label">Phone</label>
+                      <input id="contactPhone" name="contactPhone" type="tel" class="form-control" required />
+                    </div>
+
+                    <div class="mb-4">
+                      <label for="contactMessage" class="form-label">Message</label>
+                      <textarea id="contactMessage" name="contactMessage" class="form-control" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-warning btn-lg rounded-pill px-4">
+                      <i class="bi bi-send-fill me-2" aria-hidden="true"></i>
+                      Send Message
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="col-lg-6">
+              <h3 class="fw-bold mb-4">Visit Our Café</h3>
+
+              <div class="mb-4">
+                <h5>
+                  <i class="bi bi-geo-alt-fill text-warning me-2"></i>Address
+                </h5>
+
+                <p class="text-muted">
+                  123 Coffee Street,<br />
+                  Downtown City,<br />
+                  India
+                </p>
+              </div>
+
+              <div class="mb-4">
+                <h5>
+                  <i class="bi bi-telephone-fill text-warning me-2"></i>Phone
+                </h5>
+
+                <p class="text-muted">+91 98765 43210</p>
+              </div>
+
+              <div class="mb-4">
+                <h5>
+                  <i class="bi bi-envelope-fill text-warning me-2"></i>Email
+                </h5>
+
+                <p class="text-muted">hello@cafename.com</p>
+              </div>
+
+              <div class="mb-4">
+                <h5>
+                  <i class="bi bi-clock-fill text-warning me-2"></i>Opening
+                  Hours
+                </h5>
+
+                <p class="text-muted mb-1">
+                  Monday – Friday : 8:00 AM – 10:00 PM
+                </p>
+
+                <p class="text-muted">Saturday – Sunday : 7:00 AM – 11:00 PM</p>
+              </div>
+
+              <!-- Google Map Placeholder -->
+
+              <div
+                class="bg-light rounded-4 border d-flex justify-content-center align-items-center shadow-sm"
+                style="height: 250px"
+              >
+                <div class="text-center">
+                  <i class="bi bi-geo-alt-fill display-3 text-warning"></i>
+
+                  <h5 class="mt-3">Google Maps</h5>
+
+                  <p class="text-muted mb-0">Map Placeholder</p>
+                </div>
+              </div>
+
+              <!-- Social Icons -->
+
+              <div class="mt-4">
+                <a href="#" class="btn btn-outline-dark rounded-circle me-2" aria-label="Facebook">
+                  <i class="bi bi-facebook" aria-hidden="true"></i>
+                </a>
+
+                <a href="#" class="btn btn-outline-dark rounded-circle me-2" aria-label="Instagram">
+                  <i class="bi bi-instagram" aria-hidden="true"></i>
+                </a>
+
+                <a href="#" class="btn btn-outline-dark rounded-circle me-2" aria-label="Twitter">
+                  <i class="bi bi-twitter-x" aria-hidden="true"></i>
+                </a>
+
+                <a href="#" class="btn btn-outline-dark rounded-circle" aria-label="YouTube">
+                  <i class="bi bi-youtube" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================
+         Footer
+    ========================== -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Logo -->
+
+          <div class="col-lg-3">
+            <h3 class="fw-bold">
+              <i class="bi bi-cup-hot-fill text-warning"></i>
+              Café
+            </h3>
+
+            <p class="text-light mt-3">
+              Fresh coffee, delicious food, and unforgettable moments served
+              every day.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+
+          <div class="col-lg-3">
+            <h5 class="mb-3">Quick Links</h5>
+
+            <ul class="list-unstyled">
+              <li>
+                <a href="#home" class="text-decoration-none text-light">Home</a>
+              </li>
+              <li>
+                <a href="#about" class="text-decoration-none text-light"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a href="#menu" class="text-decoration-none text-light">Menu</a>
+              </li>
+              <li>
+                <a href="#contact" class="text-decoration-none text-light"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Popular Menu -->
+
+          <div class="col-lg-3">
+            <h5 class="mb-3">Popular Menu</h5>
+
+            <ul class="list-unstyled">
+              <li>Cappuccino</li>
+              <li>Espresso</li>
+              <li>Pizza</li>
+              <li>Chocolate Cake</li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+
+          <div class="col-lg-3">
+            <h5 class="mb-3">Newsletter</h5>
+
+            <p class="text-light">Subscribe for offers and updates.</p>
+
+            <div class="input-group mb-3">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Email Address"
+              />
+
+              <button class="btn btn-warning">Subscribe</button>
+            </div>
+
+            <div class="mt-3">
+              <a href="#" class="text-warning fs-4 me-3">
+                <i class="bi bi-facebook"></i>
+              </a>
+
+              <a href="#" class="text-warning fs-4 me-3">
+                <i class="bi bi-instagram"></i>
+              </a>
+
+              <a href="#" class="text-warning fs-4 me-3">
+                <i class="bi bi-twitter-x"></i>
+              </a>
+
+              <a href="#" class="text-warning fs-4">
+                <i class="bi bi-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-secondary my-4" />
+
+        <div
+          class="d-flex flex-column flex-md-row justify-content-between align-items-center"
+        >
+          <p class="mb-3 mb-md-0">© 2026 Café. All Rights Reserved.</p>
+
+          <a href="#home" class="btn btn-warning rounded-circle">
+            <i class="bi bi-arrow-up"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
